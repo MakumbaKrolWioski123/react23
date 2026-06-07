@@ -1,0 +1,3 @@
+Utility-first (np. Tailwind CSS) polega na używaniu małych klas do pojedynczych stylów bez tworzenia własnych klas CSS, 
+a tradycyjne podejście (np. Bootstrap) korzysta z gotowych komponentów i własnych arkuszy stylów. 
+Utility-first daje większą elastyczność i szybsze tworzenie interfejsów, ale kod HTML może być mniej czytelny przez dużą liczbę klas.
